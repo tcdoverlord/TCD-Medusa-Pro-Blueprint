@@ -1,0 +1,21 @@
+# Documentation repository only; keep private operational data out
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+*.sql
+*.dump
+*.log
+*.bak
+*.zip
+*.exe
+node_modules/
+private/
+backups/
+secrets/
+local-evidence/
